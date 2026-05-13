@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/authFragment">
+
+    <!-- ── Auth (start) ── -->
+    <fragment
+        android:id="@+id/authFragment"
+        android:name="com.nammareshme.pride.ui.fragment.AuthFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_auth">
+        <action
+            android:id="@+id/action_authFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/authFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- ── Home / Batch Manager ── -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nammareshme.pride.ui.fragment.HomeFragment"
+        android:label="@string/batches"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <!-- ── Dashboard / Monitor ── -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.nammareshme.pride.ui.fragment.DashboardFragment"
+        android:label="@string/monitor"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboardFragment_to_historyFragment"
+            app:destination="@id/historyFragment" />
+    </fragment>
+
+    <!-- ── History ── -->
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.nammareshme.pride.ui.fragment.HistoryFragment"
+        android:label="@string/history"
+        tools:layout="@layout/fragment_history" />
+
+    <!-- ── Profile ── -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.nammareshme.pride.ui.fragment.ProfileFragment"
+        android:label="@string/profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_authFragment"
+            app:destination="@id/authFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- ── Settings ── -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.nammareshme.pride.ui.fragment.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

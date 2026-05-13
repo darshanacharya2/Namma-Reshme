@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    strings.xml — English strings.
+    All advice keys mirror i18n.tsx EXACTLY so the Logic Engine key lookup works.
+    Kannada translations go in res/values-kn/strings.xml (see values-kn folder).
+-->
+<resources>
+    <!-- App -->
+    <string name="app_name">Namma Reshme</string>
+    <string name="pride_karnataka">Pride of Karnataka</string>
+    <string name="app_version">Namma Reshme v%1$s</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="create_profile">Create Farmer Profile</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="not_registered">Not registered?</string>
+    <string name="create_account">Create an account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login_here">Login here</string>
+    <string name="user_id_placeholder">User ID</string>
+    <string name="password_placeholder">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="gmail_email">Email (Gmail)</string>
+    <string name="password_hint">Use 8+ characters with letters &amp; numbers</string>
+    <string name="invalid_credentials">Invalid User ID or Password</string>
+    <string name="user_exists">User ID already exists</string>
+    <string name="weak_password">Password must be 8+ characters with at least one letter and one number</string>
+    <string name="reg_success">Registration successful! Please login.</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+
+    <!-- Navigation -->
+    <string name="batches">Batches</string>
+    <string name="monitor">Monitor</string>
+    <string name="history">History</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+
+    <!-- Batch Manager -->
+    <string name="new_batch">New Batch</string>
+    <string name="create_batch">Create Batch</string>
+    <string name="breed">Breed Name</string>
+    <string name="start_date">Start Date</string>
+    <string name="active_batch">Batch Active</string>
+    <string name="delete_batch">Delete Batch</string>
+    <string name="delete_confirm">Are you sure you want to delete this batch? This action cannot be undone.</string>
+    <string name="start_first_crop">Start your first crop</string>
+    <string name="log_instruction">Log rearing house environment 3 times daily to protect your silkworms.</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Breed names -->
+    <string name="bivoltine_hybrid">Bivoltine Hybrid</string>
+    <string name="multivoltine_cross">Multivoltine Cross</string>
+    <string name="csr2_csr4">CSR2 x CSR4</string>
+    <string name="mysore_seed">Mysore Seed</string>
+    <string name="mulberry">Mulberry Silkworm</string>
+    <string name="tasar">Tasar Silkworm</string>
+    <string name="eri">Eri Silkworm</string>
+    <string name="muga">Muga Silkworm</string>
+
+    <!-- Dashboard -->
+    <string name="day_label">Day %1$d</string>
+    <string name="target">TARGET</string>
+    <string name="target_temp">Target Temp</string>
+    <string name="target_hum">Target Hum</string>
+    <string name="temperature">Temperature</string>
+    <string name="humidity">Humidity</string>
+    <string name="climate_logger">Climate Logger</string>
+    <string name="see_history">See History</string>
+    <string name="submit">Submit</string>
+    <string name="log_saved">Climate reading saved!</string>
+    <string name="enter_data">Enter Climate Data</string>
+    <string name="growth_timeline">Growth Timeline</string>
+    <string name="growth_phase">Current Growth Phase</string>
+    <string name="logic_engine">Logic Engine Active</string>
+    <string name="ideal_protocol">Growth Protocol</string>
+    <string name="stage_note">Stage Note</string>
+    <string name="stage_sensitive_note">Worms are extremely sensitive in this stage. Maintain precise ventilation.</string>
+
+    <!-- Instar stage labels -->
+    <string name="instar_1">1st Instar (Chawki)</string>
+    <string name="instar_2">2nd Instar (Chawki)</string>
+    <string name="instar_3">3rd Instar</string>
+    <string name="instar_4">4th Instar</string>
+    <string name="instar_5">5th Instar</string>
+    <string name="spinning">Spinning (Harvest)</string>
+    <string name="hatch">Hatch</string>
+    <string name="chawki">Chawki</string>
+    <string name="adult">Adult</string>
+
+    <!-- Validation warnings -->
+    <string name="temp_low">Temperature is too low for rearing!</string>
+    <string name="temp_high">Temperature is too high for rearing!</string>
+    <string name="hum_low">Humidity is too low for rearing!</string>
+    <string name="hum_high">Humidity is too high for rearing!</string>
+    <string name="temp_abb">Temp</string>
+    <string name="hum_abb">Hum</string>
+
+    <!-- Advice Panel -->
+    <string name="system_optimized">System Optimized ✓</string>
+    <string name="action_required">Action Required!</string>
+    <string name="smart_insights">Gemini Smart Insights</string>
+
+    <!-- ═══ ADVICE STRINGS (Logic Engine keys — must match exactly) ═══ -->
+    <!-- Instar 1 -->
+    <string name="adv_i1_th">Temperature too high for young worms! Increase ventilation and spray fine mist.</string>
+    <string name="adv_i1_tl">Too cold! Use charcoal heaters or light bulbs to warm the room.</string>
+    <string name="adv_i1_hh">Too humid! Sprinkle dry lime powder on the rearing beds.</string>
+    <string name="adv_i1_hl">Too dry! Hang wet gunny bags and spray water on the floor.</string>
+    <string name="adv_i1_id">Perfect for Chawki. Ensure fresh mulberry leaves are fed every 6 hours.</string>
+    <!-- Instar 2 -->
+    <string name="adv_i2_th">Danger! High heat will cause early molting. Open all windows.</string>
+    <string name="adv_i2_tl">Slow growth risk. Maintain 27°C for healthy development.</string>
+    <string name="adv_i2_hh">Humidity is high. Ensure proper cross-ventilation.</string>
+    <string name="adv_i2_hl">Dry air kills cocoons. Place water basins around the room.</string>
+    <string name="adv_i2_id">Growth is steady. Monitor for uniform molting.</string>
+    <!-- Instar 3 -->
+    <string name="adv_i3_th">Middle stage requires cooler air. Reduce direct sunlight entering.</string>
+    <string name="adv_i3_tl">Worms will become sluggish. Keep the room closed during nights.</string>
+    <string name="adv_i3_hh">High humidity causes flacherie disease. Use bed disinfectants.</string>
+    <string name="adv_i3_hl">Leaves are drying too fast. Increase dusting frequency.</string>
+    <string name="adv_i3_id">Safe zone. Maintain hygiene in the rearing house.</string>
+    <!-- Instar 4 -->
+    <string name="adv_i4_th">Late age worms need cool breeze. Exhaust fans should be ON.</string>
+    <string name="adv_i4_tl">Optimal growth delayed. Check for drafts in the room.</string>
+    <string name="adv_i4_hh">High risk of infection. Do not spray water near the beds.</string>
+    <string name="adv_i4_hl">Low humidity reduces leaf quality. Feed late at night.</string>
+    <string name="adv_i4_id">Good progress. Worms are growing fast now.</string>
+    <!-- Instar 5 -->
+    <string name="adv_i5_th">Max temperature exceeded! Use cool roof painting or sprinklers.</string>
+    <string name="adv_i5_tl">Room is too cold for peak metabolism. Use covers.</string>
+    <string name="adv_i5_hh">Extreme disease risk! Keep the floor completely dry.</string>
+    <string name="adv_i5_hl">Maintain 65% humidity to prevent dehydration before spinning.</string>
+    <string name="adv_i5_id">Peak feeding stage. Provide abundant fresh leaves.</string>
+    <!-- Spinning -->
+    <string name="adv_spin_th">High heat makes silk brittle. Ensure shade for mountages.</string>
+    <string name="adv_spin_tl">Mounting delayed. Silkworms will struggle to spin.</string>
+    <string name="adv_spin_hh">Moisture trapped in cocoons. Use heaters to reduce humidity.</string>
+    <string name="adv_spin_hl">Cocoons might dry prematurely. Maintain gentle airflow.</string>
+    <string name="adv_spin_id">Harvest near! Ensure worms are properly transferred to Chandrike/Plastic Mountages.</string>
+
+    <!-- History -->
+    <string name="log_history">Climate Log History</string>
+    <string name="no_data_logged">No data points logged yet.</string>
+
+    <!-- Profile -->
+    <string name="farmer_profile">Farmer Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="profile_updated">Profile updated successfully</string>
+    <string name="logout">Logout</string>
+    <string name="log_out_account">Logout from Account</string>
+    <string name="registered_farmer">Registered Farmer</string>
+    <string name="user_id">User ID</string>
+
+    <!-- Settings -->
+    <string name="language">Language</string>
+    <string name="switch_lang">ಕನ್ನಡ</string>
+    <string name="switch_lang_hint">Switch to Kannada</string>
+    <string name="theme">App Theme</string>
+    <string name="light_mode">Light Mode</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="reminders">Data Entry Reminders</string>
+    <string name="reminders_desc">Get notified to log climate data 3 times daily</string>
+
+    <!-- Notifications -->
+    <string name="reminder_title">Climate Logging Reminder</string>
+    <string name="reminder_body">It has been a while since your last log. Please check the climate for your silkworm batch.</string>
+
+    <!-- Feedback -->
+    <string name="app_feedback">Send App Feedback</string>
+    <string name="feedback_placeholder">Tell us about your experience…</string>
+    <string name="submit_feedback">Submit Feedback</string>
+    <string name="share_thoughts">Share Your Thoughts</string>
+    <string name="help_text">Help us make Karnataka\'s sericulture better</string>
+    <string name="feedback_success">Thank you for your feedback!</string>
+</resources>
